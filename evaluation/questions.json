@@ -1,0 +1,8 @@
+[
+  {"question":"How many casual leave days can an employee take per year?","expected_document":"Leave_Policy.txt"},
+  {"question":"What is the maximum monthly travel reimbursement?","expected_document":"Travel_Policy.txt"},
+  {"question":"Who approves travel expenses above the standard limit?","expected_document":"Travel_Policy.txt"},
+  {"question":"What should an employee do before taking planned leave?","expected_document":"Leave_Policy.txt"},
+  {"question":"What is the standard work week?","expected_document":"Employee_Handbook.docx"},
+  {"question":"What is the company office dog policy?","expected_document":""}
+]

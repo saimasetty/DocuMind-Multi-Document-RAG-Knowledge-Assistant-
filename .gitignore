@@ -1,0 +1,28 @@
+# Virtual environments & Node dependencies
+.venv/
+.venv-1/
+venv/
+node_modules/
+
+# Secrets & environment variables
+.env
+*.env
+
+# Python & test caches
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Local databases & user uploads (keep folder structure if needed, ignore heavy data)
+*.db
+*.sqlite3
+chroma/
+uploads/*
+!uploads/.gitkeep
+server/.venv/
+server/.env
+server/data/
+client/node_modules/
+client/dist/
+__pycache__/
+*.pyc
